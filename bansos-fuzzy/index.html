@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>SPK Penerima Bantuan Sosial</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>SPK Penerima Bantuan Sosial</h1>
+    <p class="subtitle">
+      Metode Fuzzy Mamdani – Sistem Pendukung Keputusan
+    </p>
+
+    <!-- INPUT -->
+    <div class="card">
+      <h2>Input Data</h2>
+
+      <label>Penghasilan per Bulan (Rp)</label>
+      <input type="number" id="penghasilan" placeholder="Contoh: 1000000">
+
+      <label>Jumlah Tanggungan</label>
+      <input type="number" id="tanggungan" placeholder="Contoh: 4">
+
+      <label>Kondisi Rumah (0 - 100)</label>
+      <input type="number" id="rumah" placeholder="Contoh: 10">
+
+      <button onclick="prosesFuzzy()">Hitung Kelayakan</button>
+    </div>
+
+    <!-- OUTPUT -->
+    <div class="card hasil">
+      <h2>Hasil Perhitungan</h2>
+      <p>Skor Prioritas Bansos:</p>
+      <div id="skor">-</div>
+
+      <p>Kategori:</p>
+      <div id="kategori">-</div>
+    </div>
+
+    <!-- CATATAN -->
+    <div class="catatan">
+      <p><strong>Catatan:</strong></p>
+      <ul>
+        <li>Skor 0 – 1 menunjukkan tingkat prioritas penerima bantuan</li>
+        <li>Semakin tinggi skor, semakin layak menerima bantuan</li>
+        <li>Metode: Fuzzy Logic Mamdani</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="js/fuzzy.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
